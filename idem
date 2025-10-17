@@ -1,0 +1,5 @@
+git clone <repo>
+cd painel
+npm install
+npm start
+# Acesse http://localhost:3000
